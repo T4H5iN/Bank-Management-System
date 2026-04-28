@@ -20,4 +20,4 @@ A Bank Management System console application built with C#.
 dotnet run --project "Bank Management System/Bank Management System.csproj"
 ```
 
-Alternatively, you can open the solution file (`.slnx`) in Visual Studio and press `F5` to start debugging.
+Alternatively, open the solution file (`.slnx`) in Visual Studio and press `F5` to start debugging.
