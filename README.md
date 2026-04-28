@@ -1,10 +1,14 @@
 # Bank Management System
 
-A Bank Management System console application built with .NET 10.
+A Bank Management System console application built with C#.
 
 ## Prerequisites
 
 - [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+
+## Dependencies
+
+- [Newtonsoft.Json](https://www.newtonsoft.com/json) - Used for JSON serialization/deserialization.
 
 ## How to Run
 
@@ -16,4 +20,4 @@ A Bank Management System console application built with .NET 10.
 dotnet run --project "Bank Management System/Bank Management System.csproj"
 ```
 
-Alternatively, you can open the solution file (`.sln`) in Visual Studio and press `F5` to start debugging.
+Alternatively, you can open the solution file (`.slnx`) in Visual Studio and press `F5` to start debugging.
